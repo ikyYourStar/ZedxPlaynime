@@ -1,0 +1,18 @@
+debug: false
+uuid: "a3919bc4-e081-48ac-bfe4-dab52c70c3a3"
+token_id: "bBdDd82wXNM5nyuR"
+token: "KZhTKegqvJzGKs7Z1qykFYL6ZpdPXAtsZLWYpCXYPaXd9FyyVZCFRS1UbdSk3UJ5"
+api:
+  host: "0.0.0.0"
+  port: 8080
+  ssl:
+    enabled: true
+    cert: "/etc/letsencrypt/live/node.red-tree.boxd.sh/fullchain.pem"
+    key: "/etc/letsencrypt/live/node.red-tree.boxd.sh/privkey.pem"
+  upload_limit: 100
+system:
+  data: "/var/lib/pterodactyl/volumes"
+  sftp:
+    bind_port: 2022
+allowed_mounts: []
+remote: "https://panel.nxzd.my.id"
